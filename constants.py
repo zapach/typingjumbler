@@ -1,0 +1,1 @@
+SOFT_BLUE = "#D6EAF8"
